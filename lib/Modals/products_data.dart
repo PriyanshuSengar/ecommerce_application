@@ -1,7 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
-
+// all the details of the product
 class Product {
   final String title;
   final String description;
