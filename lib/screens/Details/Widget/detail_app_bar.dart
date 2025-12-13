@@ -1,10 +1,14 @@
+import 'package:ecommerce_application/Modals/products_data.dart';
+import 'package:ecommerce_application/Provider/favorite_provider.dart';
 import 'package:flutter/material.dart';
 
 class DetailAppBar extends StatelessWidget {
-  const DetailAppBar({super.key});
+  final Product product;
+  const DetailAppBar({super.key, required this.product});
 
   @override
   Widget build(BuildContext context) {
+    final provider = FavoriteProvider.of(context);
     return Padding(
       padding: EdgeInsets.all(10),
       child: Row(
@@ -19,7 +23,7 @@ class DetailAppBar extends StatelessWidget {
             },
             icon: const Icon(Icons.arrow_back_ios),
           ),
-          Spacer(),
+          const Spacer(),
           IconButton(
             style: IconButton.styleFrom(
               backgroundColor: Colors.white,
@@ -35,8 +39,16 @@ class DetailAppBar extends StatelessWidget {
 
               padding: const EdgeInsets.all(15),
             ),
-            onPressed: () {},
-            icon: const Icon(Icons.favorite),
+            onPressed: () {
+              provider.toggleFavorite(product);
+            },
+            icon: Icon(
+              provider.isExist(product)
+                  ? Icons.favorite
+                  : Icons.favorite_border,
+              color: Colors.black,
+              size: 25,
+            ),
           ),
         ],
       ),

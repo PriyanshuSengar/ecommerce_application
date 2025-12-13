@@ -28,7 +28,7 @@ class _DetailScreenState extends State<DetailScreen> {
         child: Column(
           children: [
             // for back button , share and favorite
-            DetailAppBar(),
+            DetailAppBar(product: widget.product,),
             // for detail image slider
             DetailPageImageSlider(
               onChange: (index) {

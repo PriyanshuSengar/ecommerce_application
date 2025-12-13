@@ -1,4 +1,5 @@
 import 'package:ecommerce_application/Modals/products_data.dart';
+import 'package:ecommerce_application/Provider/favorite_provider.dart';
 import 'package:ecommerce_application/constants.dart';
 import 'package:ecommerce_application/screens/Details/detail_screen.dart';
 import 'package:flutter/material.dart';
@@ -8,6 +9,7 @@ class ProductsCart extends StatelessWidget {
   const ProductsCart({super.key, required this.product});
   @override
   Widget build(BuildContext context) {
+    final provider = FavoriteProvider.of(context);
     return GestureDetector(
       onTap: () {
         Navigator.push(
@@ -34,8 +36,8 @@ class ProductsCart extends StatelessWidget {
                     tag: product.image,
                     child: Image.asset(
                       product.image,
-                      width: 120,
-                      height: 120,
+                      width: 150,
+                      height: 150,
                       fit: BoxFit.cover,
                     ),
                   ),
@@ -78,6 +80,7 @@ class ProductsCart extends StatelessWidget {
               ],
             ),
           ),
+          // for favoriteicon
           Positioned(
             child: Align(
               alignment: Alignment.topRight,
@@ -92,9 +95,13 @@ class ProductsCart extends StatelessWidget {
                   ),
                 ),
                 child: GestureDetector(
-                  onTap: () {},
+                  onTap: () {
+                    provider.toggleFavorite(product);
+                  },
                   child: Icon(
-                    Icons.favorite_border,
+                    provider.isExist(product)
+                        ? Icons.favorite
+                        : Icons.favorite_border,
                     color: Colors.white,
                     size: 22,
                   ),

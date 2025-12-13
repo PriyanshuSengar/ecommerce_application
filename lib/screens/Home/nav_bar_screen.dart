@@ -1,6 +1,7 @@
 import 'package:ecommerce_application/screens/Cart/cart_screen.dart';
 import 'package:ecommerce_application/screens/Home/home_screen.dart';
-import 'package:ecommerce_application/screens/favorite_screen.dart';
+import 'package:ecommerce_application/screens/Favorite/favorite_screen.dart';
+import 'package:ecommerce_application/screens/Profile/profile.dart';
 import 'package:flutter/material.dart';
 import 'package:ecommerce_application/constants.dart';
 
@@ -18,7 +19,7 @@ class _BottomNavBarState extends State<BottomNavBar> {
     FavoriteScreen(),
     HomeSceen(),
     CartScreen(),
-    Scaffold(),
+    Profile(),
   ];
   @override
   Widget build(BuildContext context) {

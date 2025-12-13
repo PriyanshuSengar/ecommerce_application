@@ -1,4 +1,5 @@
 import 'package:ecommerce_application/constants.dart';
+import 'package:ecommerce_application/screens/Notification/notification_screen.dart';
 import 'package:flutter/material.dart';
 
 class CustomAppBar extends StatelessWidget {
@@ -25,7 +26,9 @@ class CustomAppBar extends StatelessWidget {
             backgroundColor: kcontentcolor,
             padding: const EdgeInsets.all(15),
           ),
-          onPressed: () {},
+          onPressed: () {
+            Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>NotificationScreen()));
+          },
           icon: Icon(Icons.notifications_outlined),
         ),
       ],
