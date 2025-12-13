@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
+
 // all the details of the product
 class Product {
   final String title;
@@ -74,6 +75,54 @@ final List<Product> products = [
     colors: [Colors.black, Colors.green, Colors.white],
     category: "Mens Fashion",
     rate: 4.9,
+    quantity: 1,
+  ),
+  Product(
+    title: "Speaker",
+    description: "best quality",
+    image: "Images/speaker.jpg",
+    review: "(1587 Reviews)",
+    seller: "Speaker Store",
+    price: 1990,
+    colors: [Colors.black, Colors.white],
+    category: "Electronics",
+    rate: 4.7,
+    quantity: 1,
+  ),
+  Product(
+    title: "Shoes",
+    description: "best quality",
+    image: "Images/shoes.avif",
+    review: "(1532 Reviews)",
+    seller: "shoes store",
+    price: 9990,
+    colors: [Colors.black, Colors.green, Colors.white],
+    category: "Fashion",
+    rate: 4.1,
+    quantity: 1,
+  ),
+  Product(
+    title: "Television",
+    description: "best quality",
+    image: "Images/television.webp",
+    review: "(156 Reviews)",
+    seller: "electronics store",
+    price: 12500,
+    colors: [Colors.black, Colors.white],
+    category: "electronics",
+    rate: 4.8,
+    quantity: 1,
+  ),
+  Product(
+    title: "Iphone",
+    description: "No Comparision",
+    image: "Images/phone.jpg",
+    review: "(1760 Reviews)",
+    seller: "electronics store",
+    price: 25999,
+    colors: [Colors.black, Colors.white, Colors.deepOrange],
+    category: "electronics",
+    rate: 4.5,
     quantity: 1,
   ),
 ];

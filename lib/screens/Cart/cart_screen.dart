@@ -53,9 +53,15 @@ class _CartScreenState extends State<CartScreen> {
                     },
                     icon: const Icon(Icons.arrow_back_ios),
                   ),
-                  Text(
-                    "My Cart",
-                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 25),
+                  Padding(
+                    padding: const EdgeInsets.only(right: 50),
+                    child: Text(
+                      "My Cart",
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                        fontSize: 25,
+                      ),
+                    ),
                   ),
                   Container(),
                 ],

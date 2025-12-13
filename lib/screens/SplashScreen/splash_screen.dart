@@ -1,14 +1,16 @@
 import 'dart:async';
-import 'package:ecommerce_application/screens/Home/nav_bar_screen.dart';
 import 'package:ecommerce_application/screens/LoginScreen/login_screen.dart';
 import 'package:flutter/material.dart';
 
 class SplashScreen extends StatefulWidget {
+  const SplashScreen({super.key});
+
   @override
   State<SplashScreen> createState() => SplashscreenState();
 }
 
 class SplashscreenState extends State<SplashScreen> {
+  // ignore: constant_identifier_names
   static const String KEYLOGIN = "Login";
   @override
   void initState() {
@@ -43,6 +45,7 @@ class SplashscreenState extends State<SplashScreen> {
     );
   }
 
+  // ignore: non_constant_identifier_names
   void WhereTOGO() async {
     Timer(Duration(seconds: 2), () {
       Navigator.pushReplacement(
